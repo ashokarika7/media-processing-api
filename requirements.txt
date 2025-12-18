@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart  # For handling file uploads in FastAPI
+cloudinary        # The SDK for your image storage service
+python-dotenv     # To load credentials from the .env file
+boto3             # The AWS SDK for SQS
+sqlmodel          # A simple ORM for Python/PostgreSQL (recommended)
+psycopg2-binary   # The PostgreSQL driver
+asyncpg             # Async PostgreSQL driver
+asyncpg           # The PostgreSQL driver for asyncio
